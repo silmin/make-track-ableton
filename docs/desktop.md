@@ -2,7 +2,7 @@
 
 ターミナルを使わずに始めるための手順。コードブロックは、右上のボタンでコピーできる。
 
-必要なもの: Apple シリコン（M1 以降）の Mac、Ableton Live 12 Suite、Claude の有料プラン（Pro 以上）、1 GB ほどの空き容量。
+必要なもの: Mac、Ableton Live 12 Suite、Claude の有料プラン（Pro 以上）、1 GB ほどの空き容量。
 
 ## 1. 準備する（最初の 1 回だけ）
 
@@ -13,13 +13,13 @@ Claude のデスクトップアプリで **Code** タブを開き、環境は **
 https://github.com/silmin/make-track-ableton を、この Mac で使えるように準備してください。
 私はターミナルに詳しくないので、作業はできるだけ任せます。
 
-1. Apple シリコンの Mac か、/Applications/Ableton Live 12 Suite.app があるかを確かめる。
-   どちらかが違えば、そこで止めて教える。
+1. /Applications/Ableton Live 12 Suite.app があるか確かめる。無ければ、そこで止めて教える。
 2. git と Homebrew があるか確かめ、無ければ入れる。
    パスワードの入力など私の操作が要るときは、何をすればよいかを 1 つずつ教える。
 3. 今開いているフォルダの中に、make-track-ableton という名前で clone する。
 4. README.md の「はじめに」と「前提」を読み、足りない道具を入れる。
-   入れた直後に見つからないときは、/opt/homebrew/bin にあるものを直接使う。
+   入れた直後に見つからないときは、Homebrew の bin フォルダ
+   （/opt/homebrew/bin、Intel Mac なら /usr/local/bin）にあるものを直接使う。
 5. clone したフォルダで uv sync を実行する。
    続けて uv run python build.py songs/while-you-sleep を実行し、手本の曲ができるか確かめる。
 6. 終わったら、次の 2 つを教える。

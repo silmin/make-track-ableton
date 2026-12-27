@@ -10,3 +10,8 @@ dependencies = [
     "soundfile",
     "librosa>=0.11.0",
 ]
+
+[tool.uv]
+# numba と llvmlite は、その Mac 用のビルド済みがある版を選ぶ。Intel Mac では少し古い版になる
+no-build-package = ["numba", "llvmlite"]
+required-environments = ["sys_platform == 'darwin' and platform_machine == 'x86_64'"]

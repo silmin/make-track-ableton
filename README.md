@@ -158,7 +158,8 @@ Saturator のハードクリップは Live と同じ計算なので、`capture.p
 
 ## 前提
 
-- Apple シリコンの Mac。Live の起動と終了に macOS の機能を使い、依存パッケージに Intel Mac 用のビルドが無い。
+- Mac。Live の起動と終了に macOS の機能を使う。Intel Mac では、`numba` だけ少し古い版が自動で入る。
+  Intel 版の動作は Rosetta でビルドと測定まで確かめたもので、実機と `capture.py` での録音は未確認。
 - Ableton Live 12 Suite が `/Applications/Ableton Live 12 Suite.app` にあること。
   `.als` の土台に同梱の「8-Track Template」、Limiter の定義に「Quick Start Song」、
   Saturator の定義に Core Library の既定のプリセット、`capture.py` の Max デバイスの定義に Suite のデモ曲を使う。

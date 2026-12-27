@@ -28,7 +28,7 @@ uv sync
    /make-track <作りたい曲>
    ```
 
-参考曲が無いときや、好みが `notes.md` にも依頼文にも書かれていないときは、作り始める前に Claude が渡し方を添えて尋ねる。
+参考曲が無いときや、好みがそのジャンルの `notes.md` にも依頼文にも書かれていないときは、作り始める前に Claude が渡し方を添えて尋ねる。
 参考曲が思いつかなければ「候補を探して」と返すと、Claude が 5 曲ほど挙げる。無料配布の曲は Claude が取得し、市販曲は自分でファイルを用意する。
 答えた好みは `notes.md` に残る。無ければ「おまかせ」でよい。`notes.md` の見本は `benchmarks/notes.example.md`。
 渡し方の詳しい説明と手順は `.claude/skills/make-track/SKILL.md` にある。

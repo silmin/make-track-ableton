@@ -9,6 +9,7 @@
 ## はじめに
 
 macOS、Ableton Live 12 Suite、Claude Code が必要（詳しくは「前提」）。
+デスクトップ版の Claude を使うなら、[コピーして貼るだけの手順](docs/desktop.md)がある。
 
 ```bash
 brew install uv ffmpeg rubberband
@@ -56,7 +57,7 @@ uv sync
 | `songs/<曲>/<曲名> Project/` | Live のプロジェクト。Live Set とクリップ用の WAV | 生成 | 手元だけ |
 | `songs/<曲>/render/` | 音源。`<曲名>.wav` は Live のマスター出力の録音、`(preview)` は計算で作ったもの | 生成 | 手元だけ |
 | `.claude/skills/make-track/` | 曲を作る手順（スキル）と、作り方の決まり | 同梱 | 入る |
-| `docs/` | この README の図 | 同梱 | 入る |
+| `docs/` | この README の図と、デスクトップ版の手順 | 同梱 | 入る |
 
 「手元だけ」のものは `.gitignore` で除外している。音声は再配布できないものを含み、好みは人ごとに違うため。
 
@@ -157,12 +158,13 @@ Saturator のハードクリップは Live と同じ計算なので、`capture.p
 
 ## 前提
 
-- macOS。Live の起動と終了に macOS の機能を使う。
+- Apple シリコンの Mac。Live の起動と終了に macOS の機能を使い、依存パッケージに Intel Mac 用のビルドが無い。
 - Ableton Live 12 Suite が `/Applications/Ableton Live 12 Suite.app` にあること。
   `.als` の土台に同梱の「8-Track Template」、Limiter の定義に「Quick Start Song」、
   Saturator の定義に Core Library の既定のプリセット、`capture.py` の Max デバイスの定義に Suite のデモ曲を使う。
 - `capture.py` には Max for Live が必要。
 - Claude Code。スキルはこのフォルダで開いたときに使える。
+- `git` と、道具を入れるための [Homebrew](https://brew.sh/ja/)。
 - `uv` と `ffmpeg`。`dsp.py` の `stretch()` と `shift()` には `rubberband`（`brew install rubberband`）。
 
 ## 注意

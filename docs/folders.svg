@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+<title id="t">どこに何を置き、何ができるか</title>
+<desc id="d">1. benchmarks に参考曲と好み、packs に素材を置く。2. make-track スキルの手順に沿って、Claude が道具を動かす。3. songs に曲の設計図、Live のプロジェクト、音源ができる。</desc>
+<style>.s{font-family:'Hiragino Sans','Noto Sans JP','Noto Sans CJK JP','Yu Gothic',Meiryo,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Hiragino Sans','Noto Sans JP',monospace}text{white-space:pre}</style>
+<rect x="0.5" y="0.5" width="1199" height="719" rx="16" fill="#F6F8FA" stroke="#D0D7DE" />
+<text x="30" y="52" class="s" font-size="27" font-weight="700" fill="#1F2328" text-anchor="start">どこに何を置き、何ができるか</text>
+<circle cx="48" cy="104" r="18" fill="#9A4A00"/>
+<text x="48" y="111" class="s" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="76" y="112" class="s" font-size="22" font-weight="700" fill="#9A4A00" text-anchor="start">あなたが置く</text>
+<circle cx="438" cy="104" r="18" fill="#3B3A9E"/>
+<text x="438" y="111" class="s" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="466" y="112" class="s" font-size="22" font-weight="700" fill="#3B3A9E" text-anchor="start">Claude が読んで動かす</text>
+<circle cx="828" cy="104" r="18" fill="#0B6B4A"/>
+<text x="828" y="111" class="s" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="856" y="112" class="s" font-size="22" font-weight="700" fill="#0B6B4A" text-anchor="start">曲ができる</text>
+<path d="M362 104h34m-9-9l9 9l-9 9" fill="none" stroke="#8C959F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M752 104h34m-9-9l9 9l-9 9" fill="none" stroke="#8C959F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="30" y="144" width="360" height="236" rx="12" fill="#FFFFFF" stroke="#D0D7DE" />
+<path d="M30 188V156a12 12 0 0 1 12-12H378a12 12 0 0 1 12 12V188Z" fill="#FFF1E0"/>
+<text x="48" y="173" class="m" font-size="18" font-weight="700" fill="#9A4A00" text-anchor="start">benchmarks/</text>
+<text x="372" y="173" class="s" font-size="15" font-weight="400" fill="#9A4A00" text-anchor="end">参考曲と好み</text>
+<text x="48" y="217" class="m" font-size="17" font-weight="600" fill="#1F2328" text-anchor="start">&lt;ジャンル名&gt;/好きな曲.mp3</text>
+<text x="48" y="240" class="s" font-size="16" font-weight="400" fill="#57606A" text-anchor="start">参考曲。測って目標にする</text>
+<rect x="300" y="224" width="74" height="22" rx="11" fill="#FFFFFF" stroke="#8C959F" stroke-dasharray="3 3"/>
+<text x="337" y="240" class="s" font-size="14" font-weight="400" fill="#57606A" text-anchor="middle">手元だけ</text>
+<text x="48" y="275" class="m" font-size="17" font-weight="600" fill="#1F2328" text-anchor="start">&lt;ジャンル名&gt;/notes.md</text>
+<text x="48" y="298" class="s" font-size="16" font-weight="400" fill="#57606A" text-anchor="start">好きな点、避けたい点</text>
+<rect x="300" y="282" width="74" height="22" rx="11" fill="#FFFFFF" stroke="#8C959F" stroke-dasharray="3 3"/>
+<text x="337" y="298" class="s" font-size="14" font-weight="400" fill="#57606A" text-anchor="middle">手元だけ</text>
+<text x="48" y="333" class="m" font-size="17" font-weight="600" fill="#1F2328" text-anchor="start">notes.example.md</text>
+<text x="48" y="356" class="s" font-size="16" font-weight="400" fill="#57606A" text-anchor="start">notes.md の書き方の見本</text>
+<rect x="30" y="398" width="360" height="178" rx="12" fill="#FFFFFF" stroke="#D0D7DE" />
+<path d="M30 442V410a12 12 0 0 1 12-12H378a12 12 0 0 1 12 12V442Z" fill="#FFF1E0"/>
+<text x="48" y="427" class="m" font-size="18" font-weight="700" fill="#9A4A00" text-anchor="start">packs/</text>
+<text x="372" y="427" class="s" font-size="15" font-weight="400" fill="#9A4A00" text-anchor="end">素材（無くてもよい）</text>
+<text x="48" y="471" class="m" font-size="17" font-weight="600" fill="#1F2328" text-anchor="start">&lt;パック名&gt;/*.wav</text>
+<text x="48" y="494" class="s" font-size="16" font-weight="400" fill="#57606A" text-anchor="start">曲に使う音</text>
+<rect x="300" y="478" width="74" height="22" rx="11" fill="#FFFFFF" stroke="#8C959F" stroke-dasharray="3 3"/>
+<text x="337" y="494" class="s" font-size="14" font-weight="400" fill="#57606A" text-anchor="middle">手元だけ</text>
+<text x="48" y="529" class="m" font-size="17" font-weight="600" fill="#1F2328" text-anchor="start">SOURCES.md</text>
+<text x="48" y="552" class="s" font-size="16" font-weight="400" fill="#57606A" text-anchor="start">素材の出どころと利用条件</text>
+<rect x="420" y="144" width="360" height="178" rx="12" fill="#FFFFFF" stroke="#D0D7DE" />
+<path d="M420 188V156a12 12 0 0 1 12-12H768a12 12 0 0 1 12 12V188Z" fill="#ECECFB"/>
+<text x="438" y="173" class="m" font-size="18" font-weight="700" fill="#3B3A9E" text-anchor="start">.claude/skills/make-track/</text>
+<text x="438" y="217" class="m" font-size="17" font-weight="600" fill="#1F2328" text-anchor="start">SKILL.md</text>
+<text x="438" y="240" class="s" font-size="16" font-weight="400" fill="#57606A" text-anchor="start">曲を作る手順。/make-track で始まる</text>
+<text x="438" y="275" class="m" font-size="17" font-weight="600" fill="#1F2328" text-anchor="start">lessons.md</text>
+<text x="438" y="298" class="s" font-size="16" font-weight="400" fill="#57606A" text-anchor="start">どのジャンルにも効く作り方の決まり</text>
+<rect x="420" y="340" width="360" height="272" rx="12" fill="#FFFFFF" stroke="#D0D7DE" />
+<path d="M420 384V352a12 12 0 0 1 12-12H768a12 12 0 0 1 12 12V384Z" fill="#ECECFB"/>
+<text x="438" y="369" class="m" font-size="18" font-weight="700" fill="#3B3A9E" text-anchor="start">*.py</text>
+<text x="762" y="369" class="s" font-size="15" font-weight="400" fill="#3B3A9E" text-anchor="end">いちばん上の階層にある道具</text>
+<text x="438" y="415" class="m" font-size="17" font-weight="600" fill="#1F2328" text-anchor="start">measure.py</text>
+<text x="566" y="415" class="s" font-size="16" font-weight="400" fill="#57606A" text-anchor="start">参考曲と仕上がりを測る</text>
+<text x="438" y="453" class="m" font-size="17" font-weight="600" fill="#1F2328" text-anchor="start">packs.py</text>
+<text x="566" y="453" class="s" font-size="16" font-weight="400" fill="#57606A" text-anchor="start">素材を探す</text>
+<text x="438" y="491" class="m" font-size="17" font-weight="600" fill="#1F2328" text-anchor="start">build.py</text>
+<text x="566" y="491" class="s" font-size="16" font-weight="400" fill="#57606A" text-anchor="start">曲を組み立てる</text>
+<text x="438" y="529" class="m" font-size="17" font-weight="600" fill="#1F2328" text-anchor="start">capture.py</text>
+<text x="566" y="529" class="s" font-size="16" font-weight="400" fill="#57606A" text-anchor="start">Live で再生して録音する</text>
+<text x="438" y="565" class="m" font-size="17" font-weight="600" fill="#1F2328" text-anchor="start">dsp.py  arrange.py  liveset.py</text>
+<text x="438" y="588" class="s" font-size="16" font-weight="400" fill="#57606A" text-anchor="start">上の道具が使う部品</text>
+<rect x="810" y="144" width="360" height="294" rx="12" fill="#FFFFFF" stroke="#D0D7DE" />
+<path d="M810 188V156a12 12 0 0 1 12-12H1158a12 12 0 0 1 12 12V188Z" fill="#E1F5EC"/>
+<text x="828" y="173" class="m" font-size="18" font-weight="700" fill="#0B6B4A" text-anchor="start">songs/&lt;曲&gt;/</text>
+<text x="828" y="217" class="m" font-size="17" font-weight="600" fill="#1F2328" text-anchor="start">song.py</text>
+<text x="828" y="240" class="s" font-size="16" font-weight="400" fill="#57606A" text-anchor="start">曲の設計図。音符、音色、構成</text>
+<text x="828" y="275" class="m" font-size="17" font-weight="600" fill="#1F2328" text-anchor="start">&lt;曲名&gt; Project/</text>
+<text x="828" y="298" class="s" font-size="16" font-weight="400" fill="#57606A" text-anchor="start">Live で開くプロジェクト</text>
+<rect x="1080" y="282" width="74" height="22" rx="11" fill="#FFFFFF" stroke="#8C959F" stroke-dasharray="3 3"/>
+<text x="1117" y="298" class="s" font-size="14" font-weight="400" fill="#57606A" text-anchor="middle">手元だけ</text>
+<text x="828" y="333" class="m" font-size="17" font-weight="600" fill="#1F2328" text-anchor="start">render/&lt;曲名&gt;.wav</text>
+<text x="828" y="356" class="s" font-size="16" font-weight="400" fill="#57606A" text-anchor="start">Live で録音した完成版</text>
+<rect x="1080" y="340" width="74" height="22" rx="11" fill="#FFFFFF" stroke="#8C959F" stroke-dasharray="3 3"/>
+<text x="1117" y="356" class="s" font-size="14" font-weight="400" fill="#57606A" text-anchor="middle">手元だけ</text>
+<text x="828" y="391" class="m" font-size="17" font-weight="600" fill="#1F2328" text-anchor="start">render/&lt;曲名&gt; (preview).wav</text>
+<text x="828" y="414" class="s" font-size="16" font-weight="400" fill="#57606A" text-anchor="start">計算で作った試聴版</text>
+<rect x="1080" y="398" width="74" height="22" rx="11" fill="#FFFFFF" stroke="#8C959F" stroke-dasharray="3 3"/>
+<text x="1117" y="414" class="s" font-size="14" font-weight="400" fill="#57606A" text-anchor="middle">手元だけ</text>
+<rect x="810" y="456" width="360" height="88" rx="12" fill="none" stroke="#8C959F" stroke-dasharray="4 4"/>
+<rect x="828" y="474" width="74" height="22" rx="11" fill="#FFFFFF" stroke="#8C959F" stroke-dasharray="3 3"/>
+<text x="865" y="490" class="s" font-size="14" font-weight="400" fill="#57606A" text-anchor="middle">手元だけ</text>
+<text x="916" y="490" class="s" font-size="16" font-weight="600" fill="#1F2328" text-anchor="start">git に入らないもの</text>
+<text x="828" y="522" class="s" font-size="16" font-weight="400" fill="#57606A" text-anchor="start">push しても GitHub には載らない</text>
+<rect x="30" y="636" width="1140" height="58" rx="12" fill="#FFFFFF" stroke="#D0D7DE" />
+<path d="M84 665H52m9-9l-9 9l9 9" fill="none" stroke="#0B6B4A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="102" y="672" class="s" font-size="18" font-weight="600" fill="#1F2328" text-anchor="start">聴いた感想を伝えると、曲を直したうえで、好みは notes.md、共通の決まりは lessons.md に残り、次の曲に活きる</text>
+</svg>

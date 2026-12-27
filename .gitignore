@@ -1,0 +1,13 @@
+# 手元だけに置くもの。音声は再配布できないものを含み、好みは人ごとに違う
+/benchmarks/*
+!/benchmarks/notes.example.md
+/packs/*
+!/packs/SOURCES.md
+/songs/*/*
+!/songs/*/song.py
+
+.venv/
+__pycache__/
+.DS_Store
+.claude/settings.local.json
+.claude/worktrees/

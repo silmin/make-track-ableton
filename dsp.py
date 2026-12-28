@@ -434,7 +434,7 @@ def limiter(x: np.ndarray, gain_db: float, ceiling_db: float, release: float = 0
     """先読みつきのリミッター。Live の Limiter をプレビュー用に近似する。
 
     Live の Limiter と同じく、抑えるのはサンプルの値。サンプルの間のピーク（トゥルーピーク）は
-    シーリングを超えることがあり、Live の録音でも同じだけ超える（手本で +0.2 dBTP）。
+    シーリングを超えることがあり、Live の録音でも同じだけ超える（実測で +0.2 dBTP）。
     """
     y = x * db(gain_db)
     ceiling = db(ceiling_db)

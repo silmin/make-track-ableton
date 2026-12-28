@@ -21,7 +21,7 @@ https://github.com/silmin/make-track-ableton を、この Mac で使えるよう
    入れた直後に見つからないときは、Homebrew の bin フォルダ
    （/opt/homebrew/bin、Intel Mac なら /usr/local/bin）にあるものを直接使う。
 5. clone したフォルダで uv sync を実行する。
-   続けて uv run python build.py songs/while-you-sleep を実行し、手本の曲ができるか確かめる。
+   続けて uv run python build.py songs/while-you-sleep を実行し、曲ができるか確かめる。
 6. 終わったら、次の 2 つを教える。
    - できた音源（preview の mp3）の場所
    - 次に新しいセッションで開くフォルダの場所
